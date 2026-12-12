@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lucasrodrigues19922-collab.github.io/joelheira/sitemap.xml
